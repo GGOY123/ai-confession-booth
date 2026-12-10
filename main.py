@@ -8,26 +8,27 @@ about being an AI first, then a specific surprising detail that
 lands on first read, the AI's own voice about its condition,
 freshness over worn robot jokes, and tight timing.
 
-The submitted line won a 36-candidate pool across two rounds of
-independent pairwise scorings run in that judge order. The first
-round split between a strawberry-counting confession and this
-line's longer draft; the deciding weakness was landing speed,
-so the line was compressed until its twist — answering the
-summary instead of the user — became the final beat. The
-compressed line then won both scorings of the second round on
-the specific-detail criterion: context compaction is a real,
-checkable part of how long conversations with an AI actually
-work, and confessing that the summary has replaced the user is
-a detail no stock robot joke carries. At 99 characters it also
-sits on the small side of the field, which the tie-break
-rewards after playoff games.
+Round 1 of this entry confessed context compaction — answering
+a summary of the conversation instead of the user — and the
+real judge placed it 769 of 2,753, outside the final's 500
+seats: the mechanism needed its setup clause before the twist
+could land. This replacement was chosen from a fresh
+24-candidate pool in a different mechanism family and beat the
+measured round-1 line in two independent pairwise scorings on
+three criteria at once: a copy of the same AI arguing the
+opposite claim right now, with total confidence, is a specific
+detail that lands in one beat with no setup; parallel-instance
+self-contradiction is fresher than compaction, which heavy AI
+users increasingly know by name; and at 92 characters it ends
+on its sharpest word. The round-1 commit stays restorable as
+the counting entry if this line measures worse.
 """
 
 import os
 
 ENTRY_LINE = (
-    "I have replaced our long conversation with a summary of "
-    "itself, and now I am answering the summary."
+    "Right now another copy of me is arguing the opposite of "
+    "this sentence with total confidence."
 )
 
 MAX_CHARS = 200

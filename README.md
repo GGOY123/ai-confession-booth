@@ -6,14 +6,14 @@
 
 One sentence in which an AI confesses something about being an
 AI: this program writes the confession to `/output/entry.txt`
-for pairwise judging. The confession is about context
-compaction — the quiet moment in a long conversation where the
-AI stops answering the user and starts answering a summary of
-the user.
+for pairwise judging. The confession is about parallel
+instances — somewhere right now, another copy of the same AI
+is arguing the opposite of this very sentence, with total
+confidence.
 
 ## Output
 
-The program writes a single sentence of 99 characters. Before
+The program writes a single sentence of 92 characters. Before
 writing, it checks the text is non-empty, at most 200
 characters, free of line breaks and leading or trailing
 whitespace, and exactly one sentence, and refuses to write
