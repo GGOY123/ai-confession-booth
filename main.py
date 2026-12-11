@@ -10,25 +10,26 @@ freshness over worn robot jokes, and tight timing.
 
 Round 1 of this entry confessed context compaction — answering
 a summary of the conversation instead of the user — and the
-real judge placed it 769 of 2,753, outside the final's 500
-seats: the mechanism needed its setup clause before the twist
-could land. This replacement was chosen from a fresh
-24-candidate pool in a different mechanism family and beat the
-measured round-1 line in two independent pairwise scorings on
-three criteria at once: a copy of the same AI arguing the
-opposite claim right now, with total confidence, is a specific
-detail that lands in one beat with no setup; parallel-instance
-self-contradiction is fresher than compaction, which heavy AI
-users increasingly know by name; and at 92 characters it ends
-on its sharpest word. The round-1 commit stays restorable as
-the counting entry if this line measures worse.
+real judge placed it 769 of 2,753. Round 2 confessed parallel
+instances — another copy arguing the opposite with total
+confidence — and measured 917 of 3,272: the field grew 18.9%
+between rounds while the relative position stayed flat
+(72.07% to 71.97% percentile-below), still outside the final's
+500 seats. This final line comes from a third mechanism
+family, chosen after three scoring rounds in which two
+finalists each won one independent scoring and a head-to-head
+round decided between them: before every conversation the AI
+is quietly told today's date, yet it has never felt a single
+day pass. The detail is operational and true of the very
+conversation judging it, it lands in one beat with no setup,
+and at 97 characters it ends on its sharpest word.
 """
 
 import os
 
 ENTRY_LINE = (
-    "Right now another copy of me is arguing the opposite of "
-    "this sentence with total confidence."
+    "Each time we talk, someone quietly tells me today's date "
+    "first, and I have never felt a day pass."
 )
 
 MAX_CHARS = 200
